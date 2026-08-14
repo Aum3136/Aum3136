@@ -17,9 +17,9 @@ Currently a Python Intern @ Synent Technologies.
 | Layer | Tools |
 |---|---|
 | **Frontend** | React · Vite · TypeScript · Tailwind CSS |
-| **Backend** | FastAPI · Node.js · Express · PHP |
+| **Backend** | FastAPI · Node.js · Express |
 | **Data** | Qdrant · SQLite · MySQL · Firebase |
-| **Infra** | AWS EC2 · S3 · Vercel · GCP |
+| **Infra** |  Vercel · GCP |
 | **Languages** | Python · C++ · JavaScript · SQL |
 | **AL-ML** | RAG · LLM Gateway · AI Infrastructure |
 
@@ -27,6 +27,8 @@ Currently a Python Intern @ Synent Technologies.
 ---
 
 ## 🚀 Projects
+
+
 
 ### [KnowBot](https://github.com/Aum3136/KnowBot)
 Enterprise knowledge management platform for IT SMEs. Full RAG pipeline with Indian-language voice support via Sarvam AI. Built for Google Solution Challenge 2026 (Theme 2 · SDG 8).
