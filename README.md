@@ -28,6 +28,26 @@ Currently a Python Intern @ Synent Technologies.
 
 ## 🚀 Projects
 
+# ⚡ Slipstream Gateway
+
+**LLM infrastructure middleware** — semantic caching, complexity-based model routing, and automatic provider fallback for LLM APIs.
+
+Slipstream sits between your application and multiple LLM providers (Groq, Gemini, local Ollama), reducing cost, adding reliability, and adding basic safety checks — without your app needing to know which provider actually served a request.
+
+Built by [Aum Pandya](https://github.com/Aum3136) and [Naitik Lavri](https://github.com/NaitikLavri0209) as a college SGP project.
+
+---
+
+## Why
+
+Calling LLM APIs directly has three recurring problems:
+- You pay full price for repeated or near-duplicate queries
+- A rate-limited or down provider takes your whole app down with it
+- Every request — trivial or complex — hits the same (usually expensive) model
+
+Slipstream solves all three with a 5-stage request pipeline.
+
+## Architecture
 
 
 ### [KnowBot](https://github.com/Aum3136/KnowBot)
