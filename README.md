@@ -18,10 +18,11 @@ Currently a Python Intern @ Synent Technologies.
 |---|---|
 | **Frontend** | React · Vite · TypeScript · Tailwind CSS |
 | **Backend** | FastAPI · Node.js · Express · PHP |
-| **AI / ML** | LangChain · Gemini 2.0 Flash · Sarvam AI · RAG |
 | **Data** | Qdrant · SQLite · MySQL · Firebase |
 | **Infra** | AWS EC2 · S3 · Vercel · GCP |
 | **Languages** | Python · C++ · JavaScript · SQL |
+| **AL-ML** | RAG · LLM Gateway · AI Infrastructure |
+
 
 ---
 
