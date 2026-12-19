@@ -1,6 +1,8 @@
 import fs from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
+import { buildWorkCards } from './build_sections.mjs';
+import { sanitizeText } from './lib/svg_text.mjs';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, '..');
@@ -29,19 +31,6 @@ async function loadEnvToken() {
     // .env is optional
   }
   return '';
-}
-
-/**
- * Sanitise API-sourced text to prevent Markdown or HTML injection in README.md.
- */
-function sanitizeText(input, maxLen = 200) {
-  if (typeof input !== 'string') return '';
-  return input
-    .replace(/[\u0000-\u001F\u007F]/g, ' ')
-    .replace(/[<>`\[\]*_\\|]/g, '')
-    .replace(/\s+/g, ' ')
-    .trim()
-    .slice(0, maxLen);
 }
 
 async function graphql(query, variables, token) {
@@ -249,15 +238,19 @@ async function fetchStatsAndProjects(login, projects, token) {
 }
 
 function renderWorkSection(projects) {
-  const lines = projects.map((p, idx) => {
-    const num = String(idx + 1).padStart(2, '0');
-    const title = sanitizeText(p.title || p.repo, 80);
-    const desc = sanitizeText(p.description || '', 180);
-    const lang = sanitizeText(p.liveLanguage || 'Code', 40);
-    const stars = Number.isFinite(p.liveStars) ? p.liveStars : 0;
-    return `${num}. **[${title}](${p.url})** — ${desc}  \n    <sub>${lang} · ★ ${stars}</sub>`;
-  });
-  return lines.join('\n');
+  const rows = [];
+  for (let i = 0; i < projects.length; i += 2) {
+    const cells = [0, 1].map((offset) => {
+      const p = projects[i + offset];
+      if (!p) return '    <td width="50%"></td>';
+      const num = String(i + offset + 1).padStart(2, '0');
+      const title = sanitizeText(p.title || p.repo, 80);
+      const desc = sanitizeText(p.description || '', 180);
+      return `    <td width="50%"><a href="${p.url}"><img src="assets/work-${num}.svg" alt="${title}: ${desc}" width="100%"/></a></td>`;
+    });
+    rows.push(`  <tr>\n${cells.join('\n')}\n  </tr>`);
+  }
+  return `<table cellspacing="0" cellpadding="0" border="0" width="100%">\n${rows.join('\n')}\n</table>`;
 }
 
 function renderStatsSection(stats) {
@@ -306,6 +299,8 @@ async function main() {
     console.warn(`WARN: Failed to fetch GitHub stats (${err.message}); keeping existing README.md content.`);
     process.exit(0);
   }
+
+  await buildWorkCards(data.projects);
 
   const readmePath = path.join(ROOT, 'README.md');
   const existing = await fs.readFile(readmePath, 'utf8');

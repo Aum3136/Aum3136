@@ -4,35 +4,34 @@
 
 <p align="center">
   <a href="https://github.com/Aum3136">GitHub</a> ·
-  <a href="https://YOUR-PORTFOLIO-URL">Website</a> ·
-  <a href="https://www.linkedin.com/in/aum-pandya31">LinkedIn</a> ·
-  <a href="mailto:YOUR@EMAIL">Email</a>
+  <a href="https://aum-portfolio-eight.vercel.app/">Website</a> ·
+  <a href="https://www.linkedin.com/in/aum-pandya31/">LinkedIn</a> ·
+  <a href="mailto:aumdpandya310306@gmail.com">Email</a>
 </p>
 
-## (01) About
+<img src="assets/h-about.svg" alt="About" width="100%"/>
+<img src="assets/about.svg" alt="Terminal card: about Aum Pandya" width="100%"/>
 
-B.Tech IT student at **CSPIT, CHARUSAT** (2024–28), based in Vadodara, Gujarat. I build backend-heavy full-stack products with an execution-first mindset while grinding DSA in C++ and system design.
-
-Previously interned at **Synent Technologies** (Python) and **Web Brains** (Node.js backend). Currently building **KnowBot**, **NutriScann**, **Sahyog**, and scalable backend systems.
-
-## (02) Selected work
+<img src="assets/h-work.svg" alt="Selected work" width="100%"/>
 
 <!--WORK:START-->
-01. **[KnowBot](https://github.com/Aum3136/knowbot_31)** — Enterprise RAG knowledge platform  
-    <sub>Code · ★ —</sub>
-02. **[AUM_Portfolio](https://github.com/Aum3136/AUM_Portfolio)** — Personal portfolio site  
-    <sub>Code · ★ —</sub>
-03. **[NutriScann](https://github.com/Aum3136/NutriScann_)** — AI nutrition tracker: food photo identification and serving size advice  
-    <sub>Code · ★ —</sub>
-04. **[Sahyog](https://github.com/Aum3136/Sahyog)** — AI disability assessment platform (SIH 2026)  
-    <sub>Code · ★ —</sub>
-05. **[TableTap](https://github.com/Aum3136/Cafe_Software)** — Multi-tenant cafe ordering SaaS  
-    <sub>Code · ★ —</sub>
-06. **[File Organizer](https://github.com/Aum3136/synent-task-Task5-FILE-ORGANIZER-Aum_Pandya)** — Python automation backend with a React neo-brutalist frontend  
-    <sub>Code · ★ —</sub>
+<table cellspacing="0" cellpadding="0" border="0" width="100%">
+  <tr>
+    <td width="50%"><a href="https://github.com/Aum3136/knowbot_31"><img src="assets/work-01.svg" alt="KnowBot: Enterprise RAG knowledge platform" width="100%"/></a></td>
+    <td width="50%"><a href="https://github.com/Aum3136/AUM_Portfolio"><img src="assets/work-02.svg" alt="AUM_Portfolio: Personal portfolio site" width="100%"/></a></td>
+  </tr>
+  <tr>
+    <td width="50%"><a href="https://github.com/Aum3136/NutriScann_"><img src="assets/work-03.svg" alt="NutriScann: AI nutrition tracker: food photo identification and serving size advice" width="100%"/></a></td>
+    <td width="50%"><a href="https://github.com/Aum3136/Sahyog"><img src="assets/work-04.svg" alt="Sahyog: AI disability assessment platform (SIH 2026)" width="100%"/></a></td>
+  </tr>
+  <tr>
+    <td width="50%"><a href="https://github.com/Aum3136/Cafe_Software"><img src="assets/work-05.svg" alt="TableTap: Multi-tenant cafe ordering SaaS" width="100%"/></a></td>
+    <td width="50%"><a href="https://github.com/Aum3136/synent-task-Task5-FILE-ORGANIZER-Aum_Pandya"><img src="assets/work-06.svg" alt="File Organizer: Python automation backend with a React neo-brutalist frontend" width="100%"/></a></td>
+  </tr>
+</table>
 <!--WORK:END-->
 
-## (03) Toolbox
+<img src="assets/h-toolbox.svg" alt="Toolbox" width="100%"/>
 
 <p align="center">
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" alt="TypeScript" width="56" height="56"/>
@@ -47,7 +46,7 @@ Previously interned at **Synent Technologies** (Python) and **Web Brains** (Node
   <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" alt="Docker" width="56" height="56"/>
 </p>
 
-## (04) By the numbers
+<img src="assets/h-numbers.svg" alt="By the numbers" width="100%"/>
 
 <!--STATS:START-->
 | Metric | Value |
@@ -61,11 +60,11 @@ Previously interned at **Synent Technologies** (Python) and **Web Brains** (Node
 **Top languages:** Run `node scripts/update.mjs` with `STATS_TOKEN` to populate.
 <!--STATS:END-->
 
-## (05) Say hi
+<img src="assets/h-hi.svg" alt="Say hi" width="100%"/>
 
 <p align="center">
   <a href="https://github.com/Aum3136">GitHub</a> ·
-  <a href="https://YOUR-PORTFOLIO-URL">Website</a> ·
-  <a href="https://www.linkedin.com/in/aum-pandya31">LinkedIn</a> ·
-  <a href="mailto:YOUR@EMAIL">Email</a>
+  <a href="https://aum-portfolio-eight.vercel.app/">Website</a> ·
+  <a href="https://www.linkedin.com/in/aum-pandya31/">LinkedIn</a> ·
+  <a href="mailto:aumdpandya310306@gmail.com">Email</a>
 </p>
