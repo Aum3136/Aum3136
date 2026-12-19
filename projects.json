@@ -1,0 +1,32 @@
+[
+  {
+    "repo": "knowbot_31",
+    "title": "KnowBot",
+    "description": "Enterprise RAG knowledge platform"
+  },
+  {
+    "repo": "AUM_Portfolio",
+    "title": "AUM_Portfolio",
+    "description": "Personal portfolio site"
+  },
+  {
+    "repo": "NutriScann_",
+    "title": "NutriScann",
+    "description": "AI nutrition tracker: food photo identification and serving size advice"
+  },
+  {
+    "repo": "Sahyog",
+    "title": "Sahyog",
+    "description": "AI disability assessment platform (SIH 2026)"
+  },
+  {
+    "repo": "Cafe_Software",
+    "title": "TableTap",
+    "description": "Multi-tenant cafe ordering SaaS"
+  },
+  {
+    "repo": "synent-task-Task5-FILE-ORGANIZER-Aum_Pandya",
+    "title": "File Organizer",
+    "description": "Python automation backend with a React neo-brutalist frontend"
+  }
+]

@@ -1,0 +1,15 @@
+{
+  "name": "Aum Pandya",
+  "handle": "AUM3136",
+  "location": "VADODARA, GUJARAT",
+  "bio": [
+    "B.Tech IT student at CSPIT, CHARUSAT (2024–28), based in Vadodara, Gujarat. I build backend-heavy full-stack products with an execution-first mindset while grinding DSA in C++ and system design.",
+    "Previously interned at Synent Technologies (Python) and Web Brains (Node.js backend). Currently building KnowBot, NutriScann, Sahyog, and scalable backend systems."
+  ],
+  "links": {
+    "github": "https://github.com/Aum3136",
+    "website": "https://aum-portfolio-eight.vercel.app/",
+    "linkedin": "https://www.linkedin.com/in/aum-pandya31/",
+    "email": "mailto:aumdpandya310306@gmail.com"
+  }
+}

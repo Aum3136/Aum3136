@@ -1,0 +1,20 @@
+{
+  "name": "aum3136-profile",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "scripts": {
+    "build:hero": "node scripts/build_hero.mjs",
+    "update:readme": "node scripts/update.mjs"
+  },
+  "dependencies": {
+    "opentype.js": "1.3.4",
+    "sharp": "0.33.5"
+  },
+  "devDependencies": {
+    "@resvg/resvg-js": "2.6.2"
+  }
+}

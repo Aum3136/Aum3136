@@ -3,54 +3,69 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Aum3136?tab=repositories">GitHub</a> ·
-  <a href="https://YOUR-PORTFOLIO-URL">Portfolio</a> ·
-  <a href="https://www.linkedin.com/in/YOUR-HANDLE">LinkedIn</a> ·
+  <a href="https://github.com/Aum3136">GitHub</a> ·
+  <a href="https://YOUR-PORTFOLIO-URL">Website</a> ·
+  <a href="https://www.linkedin.com/in/aum-pandya31">LinkedIn</a> ·
   <a href="mailto:YOUR@EMAIL">Email</a>
 </p>
 
 ## (01) About
-B.Tech IT student at **CSPIT, CHARUSAT** (2024–28), based in Vadodara. A chaotic builder with an execution-first mindset: I ship backend-heavy full-stack products, grind DSA in C++, and I'm working toward product companies and strong GCCs.
 
-- 🔭 Building: **KnowBot** (enterprise RAG), **NutriScann** (AI nutrition tracker), **Sahyog** (SIH 2026), **Slipstream Gateway** (LLM infra)
-- 🛠️ Interned at **Synent Technologies** (Python) and **Web Brains** (Node.js backend)
-- 📚 Learning: DSA for placements, system design, backend at scale
+B.Tech IT student at **CSPIT, CHARUSAT** (2024–28), based in Vadodara, Gujarat. I build backend-heavy full-stack products with an execution-first mindset while grinding DSA in C++ and system design.
 
-## (02) Solar System
-<p align="center"><img src="assets/solar-system.svg" alt="Languages orbiting" width="100%"/></p>
+Previously interned at **Synent Technologies** (Python) and **Web Brains** (Node.js backend). Currently building **KnowBot**, **NutriScann**, **Sahyog**, and scalable backend systems.
 
-## (03) Project Map
-<!-- GitSkins FREE template. In the builder: choose "Project Map" -> Code tab -> copy this section's markdown, paste below. -->
-<!-- PASTE PROJECT MAP HERE -->
+## (02) Selected work
 
-## (04) Commit Metro
-<!-- GitSkins FREE template. Choose "Commit Metro" -> Code tab -> copy section, paste below. -->
-<!-- PASTE COMMIT METRO HERE -->
+<!--WORK:START-->
+01. **[KnowBot](https://github.com/Aum3136/knowbot_31)** — Enterprise RAG knowledge platform  
+    <sub>Code · ★ —</sub>
+02. **[AUM_Portfolio](https://github.com/Aum3136/AUM_Portfolio)** — Personal portfolio site  
+    <sub>Code · ★ —</sub>
+03. **[NutriScann](https://github.com/Aum3136/NutriScann_)** — AI nutrition tracker: food photo identification and serving size advice  
+    <sub>Code · ★ —</sub>
+04. **[Sahyog](https://github.com/Aum3136/Sahyog)** — AI disability assessment platform (SIH 2026)  
+    <sub>Code · ★ —</sub>
+05. **[TableTap](https://github.com/Aum3136/Cafe_Software)** — Multi-tenant cafe ordering SaaS  
+    <sub>Code · ★ —</sub>
+06. **[File Organizer](https://github.com/Aum3136/synent-task-Task5-FILE-ORGANIZER-Aum_Pandya)** — Python automation backend with a React neo-brutalist frontend  
+    <sub>Code · ★ —</sub>
+<!--WORK:END-->
 
-## (05) Featured Projects
-| Project | What it is |
-|---|---|
-| [**KnowBot**](https://github.com/Aum3136/knowbot_31) | Enterprise RAG knowledge management (Google Solution Challenge 2026) |
-| [**NutriScann**](https://github.com/Aum3136/NutriScann_) | AI nutrition tracker |
-| [**Sahyog**](https://github.com/Aum3136/Sahyog) | AI disability assessment platform (SIH 2026) |
-| [**TableTap**](https://github.com/Aum3136/Cafe_Software) | Multi-tenant cafe ordering SaaS |
+## (03) Toolbox
 
-## (06) Stack
-<p>
-<img src="https://img.shields.io/badge/TypeScript-3178c6?logo=typescript&logoColor=white"/>
-<img src="https://img.shields.io/badge/JavaScript-f7df1e?logo=javascript&logoColor=black"/>
-<img src="https://img.shields.io/badge/Python-3776ab?logo=python&logoColor=white"/>
-<img src="https://img.shields.io/badge/C++-00599c?logo=cplusplus&logoColor=white"/>
-<img src="https://img.shields.io/badge/React-20232a?logo=react&logoColor=61dafb"/>
-<img src="https://img.shields.io/badge/Next.js-000?logo=nextdotjs"/>
-<img src="https://img.shields.io/badge/Node.js-339933?logo=nodedotjs&logoColor=white"/>
-<img src="https://img.shields.io/badge/PostgreSQL-4169e1?logo=postgresql&logoColor=white"/>
-<img src="https://img.shields.io/badge/MongoDB-47a248?logo=mongodb&logoColor=white"/>
-<img src="https://img.shields.io/badge/Docker-2496ed?logo=docker&logoColor=white"/>
+<p align="center">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/typescript/typescript-original.svg" alt="TypeScript" width="56" height="56"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/javascript/javascript-original.svg" alt="JavaScript" width="56" height="56"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" alt="Python" width="56" height="56"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/cplusplus/cplusplus-original.svg" alt="C++" width="56" height="56"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/java/java-original.svg" alt="Java" width="56" height="56"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" alt="HTML" width="56" height="56"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/css3/css3-original.svg" alt="CSS" width="56" height="56"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/react/react-original.svg" alt="React" width="56" height="56"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nodejs/nodejs-original.svg" alt="Node.js" width="56" height="56"/>
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" alt="Docker" width="56" height="56"/>
 </p>
 
-## (07) Stats
+## (04) By the numbers
+
+<!--STATS:START-->
+| Metric | Value |
+| :--- | ---: |
+| Contributions (last year) | — |
+| Current streak | — days |
+| Longest streak | — days |
+| Stars | — |
+| Repositories | — |
+
+**Top languages:** Run `node scripts/update.mjs` with `STATS_TOKEN` to populate.
+<!--STATS:END-->
+
+## (05) Say hi
+
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Aum3136&show_icons=true&theme=github_dark&hide_border=true" width="49%"/>
-  <img src="https://streak-stats.demolab.com/?user=Aum3136&theme=github-dark&hide_border=true" width="49%"/>
+  <a href="https://github.com/Aum3136">GitHub</a> ·
+  <a href="https://YOUR-PORTFOLIO-URL">Website</a> ·
+  <a href="https://www.linkedin.com/in/aum-pandya31">LinkedIn</a> ·
+  <a href="mailto:YOUR@EMAIL">Email</a>
 </p>
