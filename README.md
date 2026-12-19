@@ -1,76 +1,56 @@
+<p align="center">
+  <img src="assets/hero.svg" alt="Aum Pandya — Creative Developer" width="100%"/>
+</p>
 
-# Hi, I'm Aum Pandya👋
+<p align="center">
+  <a href="https://github.com/Aum3136?tab=repositories">GitHub</a> ·
+  <a href="https://YOUR-PORTFOLIO-URL">Portfolio</a> ·
+  <a href="https://www.linkedin.com/in/YOUR-HANDLE">LinkedIn</a> ·
+  <a href="mailto:YOUR@EMAIL">Email</a>
+</p>
 
-**IT Engineering Student · CSPIT, CHARUSAT · Gujarat, India**
+## (01) About
+B.Tech IT student at **CSPIT, CHARUSAT** (2024–28), based in Vadodara. A chaotic builder with an execution-first mindset: I ship backend-heavy full-stack products, grind DSA in C++, and I'm working toward product companies and strong GCCs.
 
-![](https://img.shields.io/badge/3rd_Year_IT-CSPIT-teal?style=flat-square)
-![](https://img.shields.io/badge/Full_Stack-React_+_FastAPI-7F77DD?style=flat-square)
-![](https://img.shields.io/badge/AI_/_RAG-Gemini_+_LangChain-378ADD?style=flat-square)
+- 🔭 Building: **KnowBot** (enterprise RAG), **NutriScann** (AI nutrition tracker), **Sahyog** (SIH 2026), **Slipstream Gateway** (LLM infra)
+- 🛠️ Interned at **Synent Technologies** (Python) and **Web Brains** (Node.js backend)
+- 📚 Learning: DSA for placements, system design, backend at scale
 
-Building at the intersection of AI and useful software — enterprise knowledge tools, nutrition AI, and cracking DSA.  
-Currently a Python Intern @ Synent Technologies.
+## (02) Solar System
+<p align="center"><img src="assets/solar-system.svg" alt="Languages orbiting" width="100%"/></p>
 
----
+## (03) Project Map
+<!-- GitSkins FREE template. In the builder: choose "Project Map" -> Code tab -> copy this section's markdown, paste below. -->
+<!-- PASTE PROJECT MAP HERE -->
 
-## 🛠 Tech Stack
+## (04) Commit Metro
+<!-- GitSkins FREE template. Choose "Commit Metro" -> Code tab -> copy section, paste below. -->
+<!-- PASTE COMMIT METRO HERE -->
 
-| Layer | Tools |
+## (05) Featured Projects
+| Project | What it is |
 |---|---|
-| **Frontend** | React · Vite · TypeScript · Tailwind CSS |
-| **Backend** | FastAPI · Node.js · Express |
-| **Data** | Qdrant · SQLite · MySQL · Firebase |
-| **Infra** |  Vercel · GCP |
-| **Languages** | Python · C++ · JavaScript · SQL |
-| **AL-ML** | RAG · LLM Gateway · AI Infrastructure |
+| [**KnowBot**](https://github.com/Aum3136/knowbot_31) | Enterprise RAG knowledge management (Google Solution Challenge 2026) |
+| [**NutriScann**](https://github.com/Aum3136/NutriScann_) | AI nutrition tracker |
+| [**Sahyog**](https://github.com/Aum3136/Sahyog) | AI disability assessment platform (SIH 2026) |
+| [**TableTap**](https://github.com/Aum3136/Cafe_Software) | Multi-tenant cafe ordering SaaS |
 
+## (06) Stack
+<p>
+<img src="https://img.shields.io/badge/TypeScript-3178c6?logo=typescript&logoColor=white"/>
+<img src="https://img.shields.io/badge/JavaScript-f7df1e?logo=javascript&logoColor=black"/>
+<img src="https://img.shields.io/badge/Python-3776ab?logo=python&logoColor=white"/>
+<img src="https://img.shields.io/badge/C++-00599c?logo=cplusplus&logoColor=white"/>
+<img src="https://img.shields.io/badge/React-20232a?logo=react&logoColor=61dafb"/>
+<img src="https://img.shields.io/badge/Next.js-000?logo=nextdotjs"/>
+<img src="https://img.shields.io/badge/Node.js-339933?logo=nodedotjs&logoColor=white"/>
+<img src="https://img.shields.io/badge/PostgreSQL-4169e1?logo=postgresql&logoColor=white"/>
+<img src="https://img.shields.io/badge/MongoDB-47a248?logo=mongodb&logoColor=white"/>
+<img src="https://img.shields.io/badge/Docker-2496ed?logo=docker&logoColor=white"/>
+</p>
 
----
-
-## 🚀 Projects
-
-# ⚡ Slipstream Gateway
-
-**LLM infrastructure middleware** — semantic caching, complexity-based model routing, and automatic provider fallback for LLM APIs.
-
-Slipstream sits between your application and multiple LLM providers (Groq, Gemini, local Ollama), reducing cost, adding reliability, and adding basic safety checks — without your app needing to know which provider actually served a request.
-
-Built by [Aum Pandya](https://github.com/Aum3136) and [Naitik Lavri](https://github.com/NaitikLavri0209) as a college SGP project.
-
----
-
-## Why
-
-Calling LLM APIs directly has three recurring problems:
-- You pay full price for repeated or near-duplicate queries
-- A rate-limited or down provider takes your whole app down with it
-- Every request — trivial or complex — hits the same (usually expensive) model
-
-Slipstream solves all three with a 5-stage request pipeline.
-
-## Architecture
-
-
-### [KnowBot](https://github.com/Aum3136/KnowBot)
-Enterprise knowledge management platform for IT SMEs. Full RAG pipeline with Indian-language voice support via Sarvam AI. Built for Google Solution Challenge 2026 (Theme 2 · SDG 8).
-`FastAPI` `LangChain` `Gemini 2.0` `Qdrant Cloud` `AWS EC2/S3` `Sarvam AI`
-
-### [NutriScann](https://github.com/Aum3136/NUTRISCANN)
-AI-powered food nutrition tracker — snap a meal, get macros instantly via Gemini Vision API. Built with Zeel Damasiya.
-`React 19` `TypeScript` `Gemini Vision` `Firebase Auth` `Node.js/Express`
-
-### AirDrawer *(open-source contribution)*
-Contributed Save-as-PNG export and gesture-based undo to an open-source hand-tracking drawing app.
-`React` `MediaPipe Hands` `WebGL`
-
----
-
-## 📌 Currently & Next
-
-- → Grinding NeetCode 150 + Striver A2Z in C++ (3-pass rule method)
-- → Levelling up Java as a parallel language
-- → More open-source contributions post-KnowBot
-- → Targeting SDE internships for summer 2026
-
----
-
-📍 Vadodara, Gujarat  |  🎓 CSPIT · CHARUSAT  |  [github.com/Aum3136](https://github.com/Aum3136)
+## (07) Stats
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=Aum3136&show_icons=true&theme=github_dark&hide_border=true" width="49%"/>
+  <img src="https://streak-stats.demolab.com/?user=Aum3136&theme=github-dark&hide_border=true" width="49%"/>
+</p>
